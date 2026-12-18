@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 164" width="900" height="164" role="img" aria-labelledby="title desc">
+  <title id="title">Seven validated application security findings</title>
+  <desc id="desc">Android had one High and two Medium findings. Web had three Medium and one Low to Medium finding. Each colored block represents one finding.</desc>
+  <rect width="900" height="164" rx="12" fill="#10253a"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#f4f8fc">
+    <text x="30" y="104" font-size="70" font-weight="bold">7</text>
+    <text x="87" y="76" font-size="22" font-weight="bold">Validated</text>
+    <text x="87" y="103" font-size="22" font-weight="bold">findings</text>
+    <path d="M225 27v110" stroke="#415469"/>
+    <g font-size="19" font-weight="bold">
+      <text x="258" y="48">Android</text>
+      <text x="258" y="92">Web</text>
+    </g>
+    <rect x="360" y="30" width="113" height="22" rx="4" fill="#ff887e"/>
+    <g fill="#f5c36b">
+      <rect x="481" y="30" width="113" height="22" rx="4"/>
+      <rect x="602" y="30" width="113" height="22" rx="4"/>
+      <rect x="360" y="74" width="113" height="22" rx="4"/>
+      <rect x="481" y="74" width="113" height="22" rx="4"/>
+      <rect x="602" y="74" width="113" height="22" rx="4"/>
+    </g>
+    <rect x="723" y="74" width="113" height="22" rx="4" fill="#78c8d8"/>
+    <g font-size="18" font-weight="bold">
+      <text x="730" y="48">3</text>
+      <text x="851" y="92">4</text>
+    </g>
+    <g font-size="17" fill="#dae6f1">
+      <circle cx="366" cy="129" r="6" fill="#ff887e"/>
+      <text x="382" y="135">1 High</text>
+      <circle cx="487" cy="129" r="6" fill="#f5c36b"/>
+      <text x="503" y="135">5 Medium</text>
+      <circle cx="639" cy="129" r="6" fill="#78c8d8"/>
+      <text x="655" y="135">1 Low / Medium</text>
+    </g>
+  </g>
+</svg>
